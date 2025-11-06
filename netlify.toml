@@ -1,0 +1,15 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# Required for Next.js Image Optimization
+[build.environment]
+  NEXT_IMAGE_ALLOWED_DOMAINS = "*"  # Matches your 'hostname: "**"' pattern
+
+# For API routes/SSR (if used)
+[functions]
+  directory = ".next/server/functions"
+  node_bundler = "esbuild"  # Faster builds

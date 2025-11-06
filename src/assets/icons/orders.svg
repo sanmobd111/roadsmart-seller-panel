@@ -1,0 +1,14 @@
+<svg width="19.833008" height="19.833008" viewBox="0 0 19.833 19.833" fill="none"
+	xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+		Created with Pixso.
+	</desc>
+	<defs />
+	<path id="Vector" d="M9.75 7.62L18.91 7.62" stroke="#CA2026" stroke-opacity="1.000000"
+		strokeWidth="1.500000" strokeLinejoin="round" strokeLinecap="round" />
+	<path id="Vector" d="M9.75 12.2L16.16 12.2" stroke="#CA2026" stroke-opacity="1.000000"
+		strokeWidth="1.500000" strokeLinejoin="round" strokeLinecap="round" />
+	<path id="Vector"
+		d="M6.25 0.75C2.58 0.75 0.75 2.58 0.75 6.25L0.75 18.16C0.75 18.67 1.16 19.08 1.66 19.08L13.58 19.08C17.25 19.08 19.08 17.25 19.08 13.58L19.08 6.25C19.08 2.58 17.25 0.75 13.58 0.75L6.25 0.75Z"
+		stroke="#CA2026" stroke-opacity="1.000000" strokeWidth="1.500000" strokeLinejoin="round" />
+</svg>
